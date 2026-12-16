@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-06-16",
+  "updated_at": "2026-12-16",
   "code": "OK",
-  "data_version": 1,
+  "data_version": 2,
   "audio_base_url": "https://raw.githubusercontent.com/SharkTechLLC/us-info/main/state_officials/ok",
   "governor": "Kevin Stitt",
   "senators": [
-    "Alan Armstrong",
-    "James Lankford"
+    "James Lankford",
+    "Kevin Hern"
   ]
 }
